@@ -1,2 +1,2 @@
-# Projet
+# Projet Calculatrice
  mini-projet en langage C
